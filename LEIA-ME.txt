@@ -1,0 +1,8 @@
+DESAPEGO DE ROUPAS DA ISA
+
+A página 1 foi redesenhada em HTML com o texto original separado em blocos mais claros.
+As páginas 2 a 14 permanecem exatamente como no PDF original.
+
+Para visualizar: extraia o ZIP e abra index.html.
+Para publicar: envie index.html e a pasta assets inteira para o GitHub.
+Ative GitHub Pages em Settings > Pages, branch main, pasta /(root).
